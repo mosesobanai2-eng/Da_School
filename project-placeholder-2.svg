@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="250" viewBox="0 0 400 250">
+  <rect width="400" height="250" fill="#f9fafb"/>
+  <!-- Mobile app mockup -->
+  <rect x="140" y="30" width="120" height="190" rx="12" fill="#ffffff" stroke="#e5e7eb" stroke-width="2"/>
+  <!-- Status bar -->
+  <rect x="145" y="38" width="30" height="4" rx="2" fill="#9ca3af"/>
+  <circle cx="250" cy="40" r="2" fill="#9ca3af"/>
+  <!-- App header -->
+  <rect x="145" y="55" width="110" height="20" rx="4" fill="#2563eb"/>
+  <!-- Content blocks -->
+  <rect x="155" y="85" width="90" height="30" rx="6" fill="#eff6ff"/>
+  <rect x="155" y="125" width="90" height="30" rx="6" fill="#eff6ff"/>
+  <rect x="155" y="165" width="90" height="30" rx="6" fill="#eff6ff"/>
+  <text x="200" y="230" text-anchor="middle" font-family="Poppins, sans-serif" font-size="14" fill="#6b7280" font-weight="500">Coming Soon</text>
+</svg>

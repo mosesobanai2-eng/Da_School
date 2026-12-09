@@ -1,0 +1,1405 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Baricho Boys National High School — a leading national boys' boarding school in Kirinyaga County, Kenya. This is a student-created showcase website concept." />
+  <title>Baricho Boys National High School</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- =========================================================
+       DISCLAIMER BANNER
+  ========================================================== -->
+  <div class="disclaimer-banner" id="disclaimerBanner">
+    <p>⚠️ This is a <strong>student-created showcase concept</strong> website. It is not the official website of Baricho Boys National High School.</p>
+    <button class="dismiss-btn" onclick="dismissBanner()" aria-label="Dismiss disclaimer">✕</button>
+  </div>
+
+  <!-- =========================================================
+       NAVIGATION
+  ========================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+
+      <!-- Logo / Crest -->
+      <a href="#home" class="nav-brand" aria-label="Baricho Boys National High School Home">
+        <div class="crest-placeholder" aria-hidden="true">
+          <img src="images/school-crest.png" alt="Baricho Boys National High School crest — High We Aim" class="nav-crest-img" />
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">BARICHO BOYS</span>
+          <span class="brand-subtitle">NATIONAL HIGH SCHOOL</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="nav-menu" id="navMenu" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#academics" class="nav-link">Academics</a></li>
+          <li><a href="#departments" class="nav-link">Departments</a></li>
+          <li><a href="#student-life" class="nav-link">Student Life</a></li>
+          <li><a href="#sports-gallery" class="nav-link">Sports Gallery</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#news" class="nav-link">News &amp; Events</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Mobile hamburger -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+    </div>
+  </header>
+
+  <!-- =========================================================
+       HERO SECTION
+  ========================================================== -->
+  <section class="hero" id="home" aria-label="Hero" style="background-image: url('images/campus-admin-block.webp');">
+    <!-- Background: actual Baricho Boys campus photograph -->
+    <div class="hero-overlay" aria-hidden="true"></div>
+    <div class="hero-content">
+      <div class="hero-badge">Est. 1964 · Kirinyaga County, Kenya</div>
+      <h1 class="hero-title">BARICHO BOYS<br/>NATIONAL HIGH SCHOOL</h1>
+      <p class="hero-tagline">Excellence in Education, Character and Leadership.</p>
+      <p class="hero-intro">Welcome to Baricho Boys National High School. Explore our learning environment, academic programmes, student activities and the community that shapes our students.</p>
+      <div class="hero-actions">
+        <a href="#about" class="btn btn-gold">Discover Our School</a>
+        <a href="#academics" class="btn btn-outline">Explore Academics</a>
+      </div>
+    </div>
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator" aria-hidden="true">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       STATS BAR
+  ========================================================== -->
+  <section class="stats-bar" aria-label="School statistics">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <span class="stat-number" data-target="1964">1964</span>
+          <span class="stat-label">Year Founded</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true"></div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="24">24<span class="stat-unit"> Acres</span></span>
+          <span class="stat-label">Campus</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true"></div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="47">47</span>
+          <span class="stat-label">Counties Served</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true"></div>
+        <div class="stat-item">
+          <span class="stat-number">National</span>
+          <span class="stat-label">School Status</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       ABOUT SECTION
+  ========================================================== -->
+  <section class="section about-section" id="about" aria-labelledby="about-heading">
+    <div class="container">
+
+      <div class="section-header">
+        <span class="section-label">Our Story</span>
+        <h2 class="section-title" id="about-heading">About Baricho Boys</h2>
+        <div class="title-ornament" aria-hidden="true"></div>
+      </div>
+
+      <!-- Introduction & History -->
+      <div class="about-intro-grid">
+        <div class="about-image-col">
+          <div class="about-image-frame">
+            <img
+              src="images/campus-main-gate.webp"
+              alt="Baricho Boys National High School — main entrance gate, Kirinyaga County"
+              class="about-img"
+              loading="lazy"
+            />
+            <div class="about-image-badge">
+              <span>Est.</span>
+              <strong>1964</strong>
+            </div>
+          </div>
+        </div>
+        <div class="about-text-col">
+          <h3 class="about-subtitle">A Legacy of Academic Excellence</h3>
+          <p>Baricho Boys National High School is a leading national boys' boarding school situated in Kirinyaga County, Kenya. Set on a serene 24-acre campus, the school provides an exceptional environment where young men are nurtured to reach their full academic and personal potential.</p>
+          <p>As a national school, Baricho Boys draws students from all 47 counties across Kenya, bringing together talented and highly motivated young men united by a common commitment to excellence, discipline and service.</p>
+          <p class="placeholder-note">📝 <em>Additional verified school history content can be added here by an authorised editor.</em></p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <span class="highlight-icon" aria-hidden="true">🏛️</span>
+              <span>National School Status</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon" aria-hidden="true">🌍</span>
+              <span>Pan-Kenya Intake</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon" aria-hidden="true">🎓</span>
+              <span>Boarding School</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Vision, Mission, Values -->
+      <div class="vmv-grid">
+        <div class="vmv-card vmv-vision">
+          <div class="vmv-icon" aria-hidden="true">👁️</div>
+          <h3>Our Vision</h3>
+          <p>[Insert the school's official vision statement here. This placeholder should be replaced with the verified and authorised vision statement of Baricho Boys National High School.]</p>
+        </div>
+        <div class="vmv-card vmv-mission">
+          <div class="vmv-icon" aria-hidden="true">🎯</div>
+          <h3>Our Mission</h3>
+          <p>[Insert the school's official mission statement here. This placeholder should be replaced with the verified and authorised mission statement of Baricho Boys National High School.]</p>
+        </div>
+        <div class="vmv-card vmv-values">
+          <div class="vmv-icon" aria-hidden="true">⚖️</div>
+          <h3>Core Values</h3>
+          <ul class="values-list">
+            <li>Academic Excellence</li>
+            <li>Integrity &amp; Discipline</li>
+            <li>Respect &amp; Responsibility</li>
+            <li>Leadership &amp; Service</li>
+            <li>Innovation &amp; Creativity</li>
+          </ul>
+          <p class="placeholder-note"><em>📝 Replace with the school's official values.</em></p>
+        </div>
+      </div>
+
+      <!-- Educational Philosophy -->
+      <div class="philosophy-block">
+        <div class="philosophy-quote" aria-label="Educational philosophy quote">
+          <span class="quote-mark" aria-hidden="true">"</span>
+          <p>We believe that every student has the potential for greatness. Our role is to provide the environment, the guidance and the opportunities that enable each young man to discover, develop and deploy that potential in service to Kenya and the world.</p>
+          <footer class="quote-footer">— Educational Philosophy of Baricho Boys National High School <em>(placeholder statement)</em></footer>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================
+       ADMINISTRATION SECTION
+  ========================================================== -->
+  <section class="section admin-section" id="administration" aria-labelledby="admin-heading">
+    <div class="container">
+
+      <div class="section-header">
+        <span class="section-label">Leadership</span>
+        <h2 class="section-title" id="admin-heading">School Leadership &amp; Administration</h2>
+        <div class="title-ornament" aria-hidden="true"></div>
+        <p class="section-desc">Baricho Boys National High School is led by experienced and dedicated professionals committed to the highest standards of academic excellence, discipline and character formation.</p>
+      </div>
+
+      <!--
+        ADMINISTRATION PHOTOGRAPH REGISTRY
+        To update: change src, alt, name and position only.
+        Files live in: images/
+        admin-principal.jpg              = Mr. Moses Muiruri
+        admin-deputy-academics.jpg       = Mr. Charles Mukundi
+        admin-deputy-administration.jpg  = Mr. Jackson Mbogo
+        admin-deputy-discipline.jpg      = Mr. Philip Chesholei Naibei
+      -->
+
+      <!-- Principal - prominent featured row -->
+      <div class="leadership-principal-row">
+        <div class="ldr-card ldr-card--principal">
+          <div class="ldr-photo-wrap">
+            <img
+              src="images/admin-principal.jpg"
+              alt="Mr. Moses Muiruri — Principal, Baricho Boys National High School"
+              class="ldr-photo"
+              loading="eager"
+            />
+            <div class="ldr-photo-frame" aria-hidden="true"></div>
+          </div>
+          <div class="ldr-info">
+            <div class="ldr-badge ldr-badge--gold">Principal</div>
+            <h3 class="ldr-name">Mr. Moses Muiruri</h3>
+            <p class="ldr-position">Principal — Baricho Boys National High School</p>
+            <div class="ldr-divider" aria-hidden="true"></div>
+            <p class="ldr-bio">Mr. Moses Muiruri provides visionary leadership to the entire school community, overseeing academic programmes, boarding operations, discipline, co-curricular activities and the school's overall strategic direction in pursuit of national excellence.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Three Deputy Heads -->
+      <div class="leadership-deputies-row">
+
+        <div class="ldr-card ldr-card--deputy">
+          <div class="ldr-photo-wrap ldr-photo-wrap--sq">
+            <img
+              src="images/admin-deputy-academics.jpg"
+              alt="Mr. Charles Mukundi — Deputy Head of Academics, Baricho Boys National High School"
+              class="ldr-photo"
+              loading="lazy"
+            />
+            <div class="ldr-photo-frame" aria-hidden="true"></div>
+          </div>
+          <div class="ldr-info">
+            <div class="ldr-badge ldr-badge--navy">Deputy Head of Academics</div>
+            <h3 class="ldr-name">Mr. Charles Mukundi</h3>
+            <p class="ldr-position">Deputy Head of Academics</p>
+            <div class="ldr-divider" aria-hidden="true"></div>
+            <p class="ldr-bio">Mr. Charles Mukundi oversees curriculum delivery, academic standards and examination preparation, working closely with all departments to drive outstanding student performance across all forms.</p>
+          </div>
+        </div>
+
+        <div class="ldr-card ldr-card--deputy">
+          <div class="ldr-photo-wrap ldr-photo-wrap--sq">
+            <img
+              src="images/admin-deputy-administration.jpg"
+              alt="Mr. Jackson Mbogo — Deputy Head of Administration, Baricho Boys National High School"
+              class="ldr-photo"
+              loading="lazy"
+            />
+            <div class="ldr-photo-frame" aria-hidden="true"></div>
+          </div>
+          <div class="ldr-info">
+            <div class="ldr-badge ldr-badge--navy">Deputy Head of Administration</div>
+            <h3 class="ldr-name">Mr. Jackson Mbogo</h3>
+            <p class="ldr-position">Deputy Head of Administration</p>
+            <div class="ldr-divider" aria-hidden="true"></div>
+            <p class="ldr-bio">Mr. Jackson Mbogo manages school operations, facilities, student boarding welfare and all administrative functions, ensuring a safe, well-resourced and orderly school environment.</p>
+          </div>
+        </div>
+
+        <div class="ldr-card ldr-card--deputy">
+          <div class="ldr-photo-wrap ldr-photo-wrap--sq">
+            <img
+              src="images/admin-deputy-discipline.jpg"
+              alt="Mr. Philip Chesholei Naibei — Deputy Head of Discipline, Baricho Boys National High School"
+              class="ldr-photo"
+              loading="lazy"
+            />
+            <div class="ldr-photo-frame" aria-hidden="true"></div>
+          </div>
+          <div class="ldr-info">
+            <div class="ldr-badge ldr-badge--navy">Deputy Head of Discipline</div>
+            <h3 class="ldr-name">Mr. Philip Chesholei Naibei</h3>
+            <p class="ldr-position">Deputy Head of Discipline</p>
+            <div class="ldr-divider" aria-hidden="true"></div>
+            <p class="ldr-bio">Mr. Philip Chesholei Naibei upholds the school's high standards of conduct, mentors students in character development and ensures a focused, respectful and purposeful school community.</p>
+          </div>
+        </div>
+
+      </div><!-- /.leadership-deputies-row -->
+
+    </div>
+  </section>
+
+  <!-- =========================================================
+       ACADEMICS SECTION
+  ========================================================== -->
+  <section class="section academics-section" id="academics" aria-labelledby="academics-heading">
+    <div class="container">
+
+      <div class="section-header">
+        <span class="section-label">Learning &amp; Growth</span>
+        <h2 class="section-title" id="academics-heading">Academic Excellence</h2>
+        <div class="title-ornament" aria-hidden="true"></div>
+        <p class="section-desc">Our curriculum is designed to challenge, inspire and equip every student with the knowledge, skills and character to succeed in higher education and life. We offer both the traditional secondary school pathway and the Competency-Based Education senior school programme.</p>
+      </div>
+
+      <!-- Feature cards (unchanged) -->
+      <div class="academics-features">
+        <div class="academics-feature-card">
+          <div class="feature-icon" aria-hidden="true">📚</div>
+          <h3>Kenya National Curriculum</h3>
+          <p>We deliver the Kenya Certificate of Secondary Education (KCSE) curriculum through a rigorous, structured and student-centred approach that prepares students for national examinations and university placement.</p>
+        </div>
+        <div class="academics-feature-card">
+          <div class="feature-icon" aria-hidden="true">🔬</div>
+          <h3>Science &amp; Technology</h3>
+          <p>Our well-equipped laboratories and experienced science faculty support practical and theoretical learning across Biology, Chemistry and Physics, fostering curiosity and scientific thinking.</p>
+        </div>
+        <div class="academics-feature-card">
+          <div class="feature-icon" aria-hidden="true">🧮</div>
+          <h3>Mathematics &amp; Sciences</h3>
+          <p>Mathematics is a cornerstone of our academic programme. Students are encouraged to develop strong problem-solving skills and analytical reasoning through consistent practice and expert instruction.</p>
+        </div>
+        <div class="academics-feature-card">
+          <div class="feature-icon" aria-hidden="true">🌐</div>
+          <h3>Languages &amp; Humanities</h3>
+          <p>Proficiency in English, Kiswahili and the Humanities broadens students' perspectives and equips them with communication skills essential for leadership and professional life.</p>
+        </div>
+        <div class="academics-feature-card">
+          <div class="feature-icon" aria-hidden="true">💻</div>
+          <h3>ICT &amp; Digital Learning</h3>
+          <p>Computer studies and digital literacy are integrated into the curriculum, preparing students for a technology-driven world and supporting learning across all subject areas.</p>
+        </div>
+        <div class="academics-feature-card">
+          <div class="feature-icon" aria-hidden="true">📖</div>
+          <h3>Library &amp; Learning Resources</h3>
+          <p>Our school library and resource centres provide students with access to a broad collection of texts, reference materials and learning resources to support independent study and research.</p>
+        </div>
+      </div>
+
+      <!-- ═══════════════════════════════════════════════════════
+           PATHWAY BLOCK 1 — Traditional Secondary School (F1–F4)
+           ═══════════════════════════════════════════════════════ -->
+      <div class="pathway-block">
+
+        <div class="pathway-block-header">
+          <div class="pathway-block-badge pathway-block-badge--navy" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="pathway-block-title">Traditional Secondary School</h3>
+            <p class="pathway-block-subtitle">Kenya Certificate of Secondary Education (KCSE)</p>
+          </div>
+          <div class="pathway-block-tag pathway-block-tag--navy">Forms 1 – 4</div>
+        </div>
+
+        <div class="pathway-steps">
+          <div class="pathway-step pathway-step--navy">
+            <div class="step-num">Form 1</div>
+            <p>Foundation &amp; orientation across all core subjects</p>
+          </div>
+          <div class="pathway-arrow" aria-hidden="true">→</div>
+          <div class="pathway-step pathway-step--navy">
+            <div class="step-num">Form 2</div>
+            <p>Deepening subject knowledge and practical skills</p>
+          </div>
+          <div class="pathway-arrow" aria-hidden="true">→</div>
+          <div class="pathway-step pathway-step--navy">
+            <div class="step-num">Form 3</div>
+            <p>Advanced study and subject specialisation</p>
+          </div>
+          <div class="pathway-arrow" aria-hidden="true">→</div>
+          <div class="pathway-step pathway-step--navy">
+            <div class="step-num">Form 4</div>
+            <p>KCSE examination preparation and university transition</p>
+          </div>
+        </div>
+
+      </div><!-- /.pathway-block -->
+
+      <!-- ═══════════════════════════════════════════════════════
+           PATHWAY BLOCK 2 — Senior School CBE (G10–G12)
+           ═══════════════════════════════════════════════════════ -->
+      <div class="pathway-block pathway-block--cbe">
+
+        <div class="pathway-block-header">
+          <div class="pathway-block-badge pathway-block-badge--gold" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="pathway-block-title">Senior School — CBE Curriculum</h3>
+            <p class="pathway-block-subtitle">Competency-Based Education (CBC) Senior School Programme</p>
+          </div>
+          <div class="pathway-block-tag pathway-block-tag--gold">Grades 10 – 12</div>
+        </div>
+
+        <div class="cbe-intro">
+          <p>The Competency-Based Education senior school programme focuses on developing learner competencies across chosen pathways, moving beyond rote learning to emphasise critical thinking, creativity, communication and practical application of knowledge.</p>
+        </div>
+
+        <div class="cbe-pathways-note">
+          <span class="cbe-note-icon" aria-hidden="true">📋</span>
+          <p><strong>Curriculum Pathways:</strong> Students in the CBE senior school select a learning pathway aligned to their strengths and career interests. [Update with the official pathway options offered at Baricho Boys once confirmed by school administration.]</p>
+        </div>
+
+        <div class="pathway-steps">
+          <div class="pathway-step pathway-step--gold">
+            <div class="step-num step-num--gold">Grade 10</div>
+            <p>Senior school entry — pathway orientation and foundational competency development</p>
+          </div>
+          <div class="pathway-arrow pathway-arrow--gold" aria-hidden="true">→</div>
+          <div class="pathway-step pathway-step--gold">
+            <div class="step-num step-num--gold">Grade 11</div>
+            <p>Deepening pathway specialisation and applied competency development</p>
+          </div>
+          <div class="pathway-arrow pathway-arrow--gold" aria-hidden="true">→</div>
+          <div class="pathway-step pathway-step--gold">
+            <div class="step-num step-num--gold">Grade 12</div>
+            <p>Senior school completion — Kenya Certificate of Advanced Level (KCAL) and higher education transition</p>
+          </div>
+        </div>
+
+        <!-- CBE detail cards -->
+        <div class="cbe-cards">
+
+          <div class="cbe-card">
+            <div class="cbe-card-level" aria-label="Grade 10">G10</div>
+            <h4 class="cbe-card-title">Grade 10</h4>
+            <p class="cbe-card-year">Senior School — Year 1</p>
+            <ul class="cbe-card-list">
+              <li>Pathway selection and orientation</li>
+              <li>Core competency foundation modules</li>
+              <li>Integrated project-based learning</li>
+              <li>Career guidance and mentorship</li>
+            </ul>
+            <p class="cbe-placeholder-note">📝 <em>Update with confirmed G10 pathway offerings.</em></p>
+          </div>
+
+          <div class="cbe-card">
+            <div class="cbe-card-level" aria-label="Grade 11">G11</div>
+            <h4 class="cbe-card-title">Grade 11</h4>
+            <p class="cbe-card-year">Senior School — Year 2</p>
+            <ul class="cbe-card-list">
+              <li>Pathway deepening and specialisation</li>
+              <li>Applied research and investigation</li>
+              <li>Community engagement projects</li>
+              <li>Leadership and life skills development</li>
+            </ul>
+            <p class="cbe-placeholder-note">📝 <em>Update with confirmed G11 pathway offerings.</em></p>
+          </div>
+
+          <div class="cbe-card">
+            <div class="cbe-card-level" aria-label="Grade 12">G12</div>
+            <h4 class="cbe-card-title">Grade 12</h4>
+            <p class="cbe-card-year">Senior School — Year 3</p>
+            <ul class="cbe-card-list">
+              <li>KCAL examination preparation</li>
+              <li>Capstone projects and portfolios</li>
+              <li>University and career transition support</li>
+              <li>Final competency assessments</li>
+            </ul>
+            <p class="cbe-placeholder-note">📝 <em>Update with confirmed G12 pathway offerings.</em></p>
+          </div>
+
+        </div><!-- /.cbe-cards -->
+
+      </div><!-- /.pathway-block--cbe -->
+
+    </div>
+  </section>
+
+  <!-- =========================================================
+       DEPARTMENTS SECTION
+  ========================================================== -->
+  <section class="section departments-section" id="departments" aria-labelledby="depts-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Academic Departments</span>
+        <h2 class="section-title" id="depts-heading">Our Departments</h2>
+        <div class="title-ornament" aria-hidden="true"></div>
+        <p class="section-desc">Our school is organised into well-resourced academic departments, each led by experienced subject specialists committed to student achievement.</p>
+      </div>
+
+      <div class="dept-grid">
+
+        <div class="dept-card">
+          <div class="dept-icon" aria-hidden="true">➕</div>
+          <h3>Mathematics</h3>
+          <p>Pure Mathematics, Applied Mathematics, Statistics and Further Mathematics. The department equips students with strong analytical and quantitative reasoning skills.</p>
+          <div class="dept-subjects">
+            <span class="subject-tag">Pure Maths</span>
+            <span class="subject-tag">Statistics</span>
+          </div>
+        </div>
+
+        <div class="dept-card">
+          <div class="dept-icon" aria-hidden="true">📝</div>
+          <h3>English</h3>
+          <p>English Language and Literature in English. The department develops reading, writing, comprehension and communication skills essential for academic and professional life.</p>
+          <div class="dept-subjects">
+            <span class="subject-tag">Language</span>
+            <span class="subject-tag">Literature</span>
+          </div>
+        </div>
+
+        <div class="dept-card">
+          <div class="dept-icon" aria-hidden="true">🗣️</div>
+          <h3>Kiswahili</h3>
+          <p>Kiswahili Lugha na Fasihi. The department nurtures national language proficiency and appreciation of East African literary heritage.</p>
+          <div class="dept-subjects">
+            <span class="subject-tag">Lugha</span>
+            <span class="subject-tag">Fasihi</span>
+          </div>
+        </div>
+
+        <div class="dept-card">
+          <div class="dept-icon" aria-hidden="true">🔬</div>
+          <h3>Sciences</h3>
+          <p>Biology, Chemistry and Physics form the core of our science programme, supported by well-equipped laboratories and experienced science educators.</p>
+          <div class="dept-subjects">
+            <span class="subject-tag">Biology</span>
+            <span class="subject-tag">Chemistry</span>
+            <span class="subject-tag">Physics</span>
+          </div>
+        </div>
+
+        <div class="dept-card">
+          <div class="dept-icon" aria-hidden="true">🌍</div>
+          <h3>Humanities</h3>
+          <p>History, Geography and Christian Religious Education. These subjects develop critical thinking, global awareness and moral reasoning.</p>
+          <div class="dept-subjects">
+            <span class="subject-tag">History</span>
+            <span class="subject-tag">Geography</span>
+            <span class="subject-tag">C.R.E</span>
+          </div>
+        </div>
+
+        <div class="dept-card">
+          <div class="dept-icon" aria-hidden="true">💻</div>
+          <h3>Computer Studies &amp; ICT</h3>
+          <p>Computer Studies and digital literacy programmes prepare students for a knowledge economy and develop computational thinking and technology skills.</p>
+          <div class="dept-subjects">
+            <span class="subject-tag">Computer Studies</span>
+            <span class="subject-tag">ICT</span>
+          </div>
+        </div>
+
+        <div class="dept-card">
+          <div class="dept-icon" aria-hidden="true">💰</div>
+          <h3>Business &amp; Commerce</h3>
+          <p>Business Studies, Economics and Accounting equip students with practical business acumen and financial literacy for entrepreneurship and professional careers.</p>
+          <div class="dept-subjects">
+            <span class="subject-tag">Business</span>
+            <span class="subject-tag">Economics</span>
+            <span class="subject-tag">Accounts</span>
+          </div>
+        </div>
+
+        <div class="dept-card">
+          <div class="dept-icon" aria-hidden="true">🎨</div>
+          <h3>Creative &amp; Technical Arts</h3>
+          <p>Art &amp; Design, Music and Technical subjects provide creative outlets and practical vocational skills that complement academic development.</p>
+          <div class="dept-subjects">
+            <span class="subject-tag">Art &amp; Design</span>
+            <span class="subject-tag">Music</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       STUDENT LIFE SECTION
+  ========================================================== -->
+  <section class="section student-life-section" id="student-life" aria-labelledby="student-life-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Beyond the Classroom</span>
+        <h2 class="section-title" id="student-life-heading">Student Life</h2>
+        <div class="title-ornament" aria-hidden="true"></div>
+        <p class="section-desc">Life at Baricho Boys extends far beyond the classroom. Our students engage in a rich variety of activities that build character, teamwork, leadership and lifelong friendships.</p>
+      </div>
+
+      <div class="life-pillars">
+        <div class="life-pillar" id="life-leadership">
+          <div class="pillar-image-wrap">
+            <img src="images/activities-marching-band.jpg" alt="Baricho Boys marching band leads a school procession, exemplifying discipline and teamwork" loading="lazy" />
+            <div class="pillar-overlay">
+              <h3>Student Leadership</h3>
+              <p>Through the Student Council, prefect system and class leadership roles, students develop governance, communication and problem-solving skills that prepare them for roles beyond school.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="life-pillar" id="life-clubs">
+          <div class="pillar-image-wrap">
+            <img src="images/sports-rugby.jpg" alt="Baricho Boys rugby team in coordinated warm-up, demonstrating teamwork and club participation" loading="lazy" />
+            <div class="pillar-overlay">
+              <h3>Clubs &amp; Societies</h3>
+              <p>From Science and Debate clubs to Drama, Music and Environmental clubs — our students explore their passions and develop talents in a structured, supportive environment.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="life-pillar" id="life-community">
+          <div class="pillar-image-wrap">
+            <img src="images/sports-football.jpg" alt="Baricho Boys football team celebrate together, exemplifying community spirit" loading="lazy" />
+            <div class="pillar-overlay">
+              <h3>Community Service</h3>
+              <p>Our students regularly participate in community development initiatives, environmental conservation and outreach programmes that instil a spirit of service and social responsibility.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Clubs grid -->
+      <div class="clubs-grid">
+        <div class="club-card">
+          <div class="club-icon" aria-hidden="true">🧪</div>
+          <h4>Science Club</h4>
+          <p>Experiments, science fairs and innovation challenges.</p>
+        </div>
+        <div class="club-card">
+          <div class="club-icon" aria-hidden="true">🗣️</div>
+          <h4>Debate Society</h4>
+          <p>Critical thinking, public speaking and argumentation.</p>
+        </div>
+        <div class="club-card">
+          <div class="club-icon" aria-hidden="true">🎭</div>
+          <h4>Drama Club</h4>
+          <p>Theatrical performances, creative writing and storytelling.</p>
+        </div>
+        <div class="club-card">
+          <div class="club-icon" aria-hidden="true">🎵</div>
+          <h4>Music &amp; Choir</h4>
+          <p>Vocal performance, instrumental music and music festivals.</p>
+        </div>
+        <div class="club-card">
+          <div class="club-icon" aria-hidden="true">🌿</div>
+          <h4>Environmental Club</h4>
+          <p>Tree planting, environmental awareness and conservation.</p>
+        </div>
+        <div class="club-card">
+          <div class="club-icon" aria-hidden="true">📰</div>
+          <h4>Journalism Club</h4>
+          <p>School magazine, news writing and media production.</p>
+        </div>
+        <div class="club-card">
+          <div class="club-icon" aria-hidden="true">💻</div>
+          <h4>Coding &amp; Tech Club</h4>
+          <p>Programming, robotics and digital innovation projects.</p>
+        </div>
+        <div class="club-card">
+          <div class="club-icon" aria-hidden="true">📖</div>
+          <h4>Reading Club</h4>
+          <p>Book reviews, literary discussions and reading challenges.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SPORTS & EXTRACURRICULAR
+  ========================================================== -->
+  <section class="section sports-section" id="sports" aria-labelledby="sports-heading">
+    <div class="container">
+      <div class="section-header section-header-light">
+        <span class="section-label section-label-gold">Athletics &amp; Sport</span>
+        <h2 class="section-title section-title-white" id="sports-heading">Sports &amp; Extracurricular</h2>
+        <div class="title-ornament title-ornament-gold" aria-hidden="true"></div>
+        <p class="section-desc section-desc-light">Sport is an integral part of life at Baricho Boys. Our students compete at local, regional and national level, developing discipline, teamwork and resilience.</p>
+      </div>
+
+      <!-- IMAGE GUIDE (to swap in future, update src and alt only):
+           sports-football.jpg      → Football
+           sports-athletics.jpg     → Athletics
+           sports-basketball.jpg    → Basketball
+           sports-volleyball.jpg    → Volleyball
+           sports-rugby.jpg         → Rugby
+           sports-table-tennis.jpg  → Table Tennis
+      -->
+      <div class="sports-grid">
+
+        <div class="sport-card">
+          <div class="sport-image">
+            <img src="images/sports-football.jpg"
+                 alt="Baricho Boys football team celebrating on the pitch"
+                 loading="lazy" />
+            <div class="sport-name-overlay">Football</div>
+          </div>
+          <div class="sport-info">
+            <h3>Football</h3>
+            <p>Our football team competes in the Kenya Secondary Schools Sports Association (KSSSA) championships at zonal, county and national level.</p>
+          </div>
+        </div>
+
+        <div class="sport-card">
+          <div class="sport-image">
+            <img src="images/sports-athletics.jpg"
+                 alt="Baricho Boys athletes racing on the track at a KSSSA meet"
+                 loading="lazy" />
+            <div class="sport-name-overlay">Athletics</div>
+          </div>
+          <div class="sport-info">
+            <h3>Athletics</h3>
+            <p>Track and field events including sprints, long-distance running, jumps and throws form a core part of our competitive sporting calendar.</p>
+          </div>
+        </div>
+
+        <div class="sport-card">
+          <div class="sport-image">
+            <img src="images/sports-basketball.jpg"
+                 alt="Baricho Boys basketball players contesting a lay-up"
+                 loading="lazy" />
+            <div class="sport-name-overlay">Basketball</div>
+          </div>
+          <div class="sport-info">
+            <h3>Basketball</h3>
+            <p>Basketball develops agility, teamwork and strategic thinking. Our team participates actively in inter-school and regional competitions.</p>
+          </div>
+        </div>
+
+        <div class="sport-card">
+          <div class="sport-image">
+            <img src="images/sports-volleyball.jpg"
+                 alt="Baricho Boys volleyball player executing a powerful spike"
+                 loading="lazy" />
+            <div class="sport-name-overlay">Volleyball</div>
+          </div>
+          <div class="sport-info">
+            <h3>Volleyball</h3>
+            <p>Volleyball is a popular team sport at Baricho Boys, with students competing in KSSSA-affiliated tournaments throughout the academic year.</p>
+          </div>
+        </div>
+
+        <div class="sport-card">
+          <div class="sport-image">
+            <img src="images/sports-rugby.jpg"
+                 alt="Baricho Boys rugby team in formation during a match warm-up"
+                 loading="lazy" />
+            <div class="sport-name-overlay">Rugby</div>
+          </div>
+          <div class="sport-info">
+            <h3>Rugby</h3>
+            <p>Rugby builds physical resilience, discipline and camaraderie. Our players develop under expert coaching in a structured and safe environment.</p>
+          </div>
+        </div>
+
+        <div class="sport-card">
+          <div class="sport-image">
+            <img src="images/sports-table-tennis.jpg"
+                 alt="Baricho Boys student competing in an indoor table tennis match"
+                 loading="lazy" />
+            <div class="sport-name-overlay">Table Tennis</div>
+          </div>
+          <div class="sport-info">
+            <h3>Table Tennis</h3>
+            <p>Table tennis, chess and other indoor activities round out our extracurricular programme, ensuring every student finds a sport that suits them.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       NEWS & EVENTS SECTION
+  ========================================================== -->
+  <section class="section news-section" id="news" aria-labelledby="news-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Latest Updates</span>
+        <h2 class="section-title" id="news-heading">News &amp; Events</h2>
+        <div class="title-ornament" aria-hidden="true"></div>
+        <p class="section-desc">Stay informed about school announcements, upcoming events and community news from Baricho Boys National High School.</p>
+      </div>
+
+      <div class="news-grid">
+
+        <article class="news-card news-card-featured">
+          <div class="news-image">
+            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=700&q=80" alt="School graduation ceremony" loading="lazy" />
+            <div class="news-category">School News</div>
+          </div>
+          <div class="news-content">
+            <time class="news-date" datetime="2025-01-01">[Publication Date]</time>
+            <h3 class="news-title"><a href="#">[Headline: School Announcement or Event Title]</a></h3>
+            <p class="news-excerpt">This is a placeholder for a school news article or event announcement. Replace this text with the actual content of the news story, including relevant details about the event, achievement or announcement.</p>
+            <a href="#" class="news-read-more" aria-label="Read more about this news article">Read More →</a>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="news-image">
+            <img src="https://images.unsplash.com/photo-1491975474562-1f4e30bc9468?w=500&q=80" alt="Academic competition" loading="lazy" />
+            <div class="news-category">Academics</div>
+          </div>
+          <div class="news-content">
+            <time class="news-date" datetime="2025-01-01">[Publication Date]</time>
+            <h3 class="news-title"><a href="#">[Academic Achievement or Competition Result]</a></h3>
+            <p class="news-excerpt">Placeholder for an academic news story. Replace with verified school achievement, competition result or academic programme announcement.</p>
+            <a href="#" class="news-read-more" aria-label="Read more about this news article">Read More →</a>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="news-image">
+            <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=500&q=80" alt="School sports event" loading="lazy" />
+            <div class="news-category">Sports</div>
+          </div>
+          <div class="news-content">
+            <time class="news-date" datetime="2025-01-01">[Publication Date]</time>
+            <h3 class="news-title"><a href="#">[Sports Event or Competition Result]</a></h3>
+            <p class="news-excerpt">Placeholder for a sports news story. Replace with verified competition results, upcoming fixtures or sporting achievements of the school.</p>
+            <a href="#" class="news-read-more" aria-label="Read more about this news article">Read More →</a>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="news-image">
+            <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?w=500&q=80" alt="Community event" loading="lazy" />
+            <div class="news-category">Community</div>
+          </div>
+          <div class="news-content">
+            <time class="news-date" datetime="2025-01-01">[Publication Date]</time>
+            <h3 class="news-title"><a href="#">[Community Event or School Activity]</a></h3>
+            <p class="news-excerpt">Placeholder for a community or events news story. Replace with details of upcoming school functions, parents' meetings or community initiatives.</p>
+            <a href="#" class="news-read-more" aria-label="Read more about this news article">Read More →</a>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="news-image">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=500&q=80" alt="Cultural event" loading="lazy" />
+            <div class="news-category">Events</div>
+          </div>
+          <div class="news-content">
+            <time class="news-date" datetime="2025-01-01">[Publication Date]</time>
+            <h3 class="news-title"><a href="#">[Upcoming School Event Title]</a></h3>
+            <p class="news-excerpt">Placeholder for an upcoming school event. Replace with the official event title, date, venue and description once confirmed by school administration.</p>
+            <a href="#" class="news-read-more" aria-label="Read more about this news article">Read More →</a>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="news-cta">
+        <a href="#" class="btn btn-navy">View All News &amp; Events</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================
+       GALLERY SECTION
+  ========================================================== -->
+  <!-- =========================================================
+       SPORTS GALLERY SECTION (Actual School Photographs)
+  ========================================================== -->
+  <section class="section sports-gallery-section" id="sports-gallery" aria-labelledby="sports-gallery-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Our Athletes in Action</span>
+        <h2 class="section-title" id="sports-gallery-heading">Sports Gallery</h2>
+        <div class="title-ornament" aria-hidden="true"></div>
+        <p class="section-desc">Actual photographs from Baricho Boys National High School sporting events and competitions.</p>
+      </div>
+
+      <!--
+        ╔══════════════════════════════════════════════════════╗
+        ║  SPORTS PHOTOGRAPH REGISTRY                         ║
+        ║  To add or swap a photo, update src and alt below.  ║
+        ║  All files live in: images/                         ║
+        ╠══════════════════════════════════════════════════════╣
+        ║  sports-football.jpg      Football team             ║
+        ║  sports-athletics.jpg     Sprint race               ║
+        ║  sports-basketball.jpg    Basketball contest        ║
+        ║  sports-volleyball.jpg    Volleyball spike          ║
+        ║  sports-rugby.jpg         Rugby team                ║
+        ║  sports-table-tennis.jpg  Table tennis match        ║
+        ╚══════════════════════════════════════════════════════╝
+      -->
+
+      <div class="sg-grid">
+
+        <!-- Football — wide featured card -->
+        <div class="sg-item sg-item--wide" data-src="images/sports-football.jpg" data-caption="Baricho Boys football team celebrate after a match">
+          <img src="images/sports-football.jpg"
+               alt="Baricho Boys football team lined up celebrating on the pitch"
+               loading="lazy" />
+          <div class="sg-overlay">
+            <div class="sg-info">
+              <span class="sg-sport-badge">⚽ Football</span>
+              <h3>The Football Team</h3>
+              <p>Baricho Boys football team celebrate after a competitive match, showcasing the school's strong football tradition.</p>
+            </div>
+            <button class="sg-zoom" aria-label="View football photograph full size">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Athletics -->
+        <div class="sg-item" data-src="images/sports-athletics.jpg" data-caption="Baricho Boys athletes competing in a sprint race">
+          <img src="images/sports-athletics.jpg"
+               alt="Baricho Boys athletes sprinting on a red-clay track at a KSSSA meet"
+               loading="lazy" />
+          <div class="sg-overlay">
+            <div class="sg-info">
+              <span class="sg-sport-badge">🏃 Athletics</span>
+              <h3>Track &amp; Field</h3>
+              <p>Baricho Boys athletes give their all in the sprint event at a regional KSSSA athletics competition.</p>
+            </div>
+            <button class="sg-zoom" aria-label="View athletics photograph full size">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Basketball -->
+        <div class="sg-item" data-src="images/sports-basketball.jpg" data-caption="Baricho Boys basketball players in a tense lay-up contest">
+          <img src="images/sports-basketball.jpg"
+               alt="Two Baricho Boys basketball players leap for the ball under the basket"
+               loading="lazy" />
+          <div class="sg-overlay">
+            <div class="sg-info">
+              <span class="sg-sport-badge">🏀 Basketball</span>
+              <h3>Basketball</h3>
+              <p>High-intensity action as Baricho Boys players contest the basket in an inter-school basketball fixture.</p>
+            </div>
+            <button class="sg-zoom" aria-label="View basketball photograph full size">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Volleyball -->
+        <div class="sg-item" data-src="images/sports-volleyball.jpg" data-caption="Baricho Boys volleyball player executing a powerful spike">
+          <img src="images/sports-volleyball.jpg"
+               alt="A Baricho Boys volleyball player leaps high to spike the ball over the net"
+               loading="lazy" />
+          <div class="sg-overlay">
+            <div class="sg-info">
+              <span class="sg-sport-badge">🏐 Volleyball</span>
+              <h3>Volleyball</h3>
+              <p>Number 9 soars above the net to deliver a powerful spike during a KSSSA volleyball competition.</p>
+            </div>
+            <button class="sg-zoom" aria-label="View volleyball photograph full size">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Rugby — wide featured card -->
+        <div class="sg-item sg-item--wide" data-src="images/sports-rugby.jpg" data-caption="Baricho Boys rugby team in formation during a pre-match warm-up">
+          <img src="images/sports-rugby.jpg"
+               alt="Baricho Boys rugby team in matching green jerseys during warm-up"
+               loading="lazy" />
+          <div class="sg-overlay">
+            <div class="sg-info">
+              <span class="sg-sport-badge">🏉 Rugby</span>
+              <h3>The Rugby Team</h3>
+              <p>The Baricho Boys rugby squad synchronise their pre-match warm-up under the guidance of their coach.</p>
+            </div>
+            <button class="sg-zoom" aria-label="View rugby photograph full size">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Table Tennis — tall card -->
+        <div class="sg-item sg-item--tall" data-src="images/sports-table-tennis.jpg" data-caption="Baricho Boys student in a competitive indoor table tennis match">
+          <img src="images/sports-table-tennis.jpg"
+               alt="A Baricho Boys student lunges to return a shot in an indoor table tennis competition"
+               loading="lazy" />
+          <div class="sg-overlay">
+            <div class="sg-info">
+              <span class="sg-sport-badge">🏓 Table Tennis</span>
+              <h3>Table Tennis</h3>
+              <p>Baricho Boys compete in indoor sports, showcasing agility and fast reflexes at a formal competition.</p>
+            </div>
+            <button class="sg-zoom" aria-label="View table tennis photograph full size">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+            </button>
+          </div>
+        </div>
+
+      </div><!-- /.sg-grid -->
+    </div>
+  </section>
+
+  <!-- ===================================================== -->
+  <section class="section gallery-section" id="gallery" aria-labelledby="gallery-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Our School in Pictures</span>
+        <h2 class="section-title" id="gallery-heading">Photo Gallery</h2>
+        <div class="title-ornament" aria-hidden="true"></div>
+        <p class="section-desc">A visual glimpse into life at Baricho Boys National High School — our campus, classrooms, sports grounds and student activities.</p>
+      </div>
+
+      <!-- Filter tabs -->
+      <div class="gallery-filters" role="tablist" aria-label="Gallery categories">
+        <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+        <button class="filter-btn" data-filter="campus" role="tab" aria-selected="false">Campus</button>
+        <button class="filter-btn" data-filter="academics" role="tab" aria-selected="false">Academics</button>
+        <button class="filter-btn" data-filter="sports" role="tab" aria-selected="false">Sports</button>
+        <button class="filter-btn" data-filter="activities" role="tab" aria-selected="false">Student Activities</button>
+        <button class="filter-btn" data-filter="events" role="tab" aria-selected="false">School Events</button>
+      </div>
+
+      <!-- Gallery grid -->
+      <div class="gallery-grid" id="galleryGrid" aria-label="School photo gallery">
+
+        <div class="gallery-item" data-category="campus" data-src="images/campus-admin-block.webp" data-caption="Baricho Boys — main academic block and assembly steps">
+          <img src="images/campus-admin-block.webp" alt="Baricho Boys main academic block with steps and Kenya flag" loading="lazy" />
+          <div class="gallery-item-overlay">
+            <span class="gallery-item-icon" aria-hidden="true">🔍</span>
+            <p>Campus</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="academics" data-src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=1200&q=80" data-caption="Students in a classroom setting">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=600&q=80" alt="Students studying in a classroom" loading="lazy" />
+          <div class="gallery-item-overlay">
+            <span class="gallery-item-icon" aria-hidden="true">🔍</span>
+            <p>Academics</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="sports" data-src="images/sports-football.jpg" data-caption="Baricho Boys football team celebrate on the pitch">
+          <img src="images/sports-football.jpg" alt="Baricho Boys football team celebrating" loading="lazy" />
+          <div class="gallery-item-overlay">
+            <span class="gallery-item-icon" aria-hidden="true">🔍</span>
+            <p>Sports</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="activities" data-src="images/activities-marching-band.jpg" data-caption="Baricho Boys marching band leads the school bus arrival procession">
+          <img src="images/activities-marching-band.jpg" alt="Baricho Boys marching band playing instruments during the school bus ceremony" loading="lazy" />
+          <div class="gallery-item-overlay">
+            <span class="gallery-item-icon" aria-hidden="true">🔍</span>
+            <p>Student Activities</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="campus" data-src="images/campus-main-gate.webp" data-caption="Baricho Boys National High School — main entrance gate">
+          <img src="images/campus-main-gate.webp" alt="Baricho Boys National High School main entrance gate with school signage" loading="lazy" />
+          <div class="gallery-item-overlay">
+            <span class="gallery-item-icon" aria-hidden="true">🔍</span>
+            <p>Campus</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="sports" data-src="images/sports-athletics.jpg" data-caption="Baricho Boys athletes in a sprint event">
+          <img src="images/sports-athletics.jpg" alt="Baricho Boys athletes racing on the track" loading="lazy" />
+          <div class="gallery-item-overlay">
+            <span class="gallery-item-icon" aria-hidden="true">🔍</span>
+            <p>Sports</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="events" data-src="images/event-school-bus.jpg" data-caption="Baricho Boys school bus acquisition ceremony with Equity Bank">
+          <img src="images/event-school-bus.jpg" alt="School bus flagging-off ceremony with Equity Bank officials and school representatives" loading="lazy" />
+          <div class="gallery-item-overlay">
+            <span class="gallery-item-icon" aria-hidden="true">🔍</span>
+            <p>School Events</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="academics" data-src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=1200&q=80" data-caption="Science laboratory practical session">
+          <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=600&q=80" alt="Science laboratory practical" loading="lazy" />
+          <div class="gallery-item-overlay">
+            <span class="gallery-item-icon" aria-hidden="true">🔍</span>
+            <p>Academics</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="activities" data-src="images/activities-marching-band.jpg" data-caption="Baricho Boys marching band in full uniform">
+          <img src="images/activities-marching-band.jpg" alt="Baricho Boys students performing with the school marching band" loading="lazy" />
+          <div class="gallery-item-overlay">
+            <span class="gallery-item-icon" aria-hidden="true">🔍</span>
+            <p>Student Activities</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="events" data-src="images/activities-marching-band.jpg" data-caption="Baricho Boys marching band leads the school procession">
+          <img src="images/activities-marching-band.jpg" alt="Baricho Boys marching band during a school event procession" loading="lazy" />
+          <div class="gallery-item-overlay">
+            <span class="gallery-item-icon" aria-hidden="true">🔍</span>
+            <p>School Events</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="campus" data-src="images/campus-side-buildings.jpg" data-caption="Baricho Boys campus — administrative and classroom buildings">
+          <img src="images/campus-side-buildings.jpg" alt="Baricho Boys campus buildings and grounds viewed from the side" loading="lazy" />
+          <div class="gallery-item-overlay">
+            <span class="gallery-item-icon" aria-hidden="true">🔍</span>
+            <p>Campus</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="sports" data-src="images/sports-basketball.jpg" data-caption="Baricho Boys basketball players in action">
+          <img src="images/sports-basketball.jpg" alt="Baricho Boys basketball players competing under the basket" loading="lazy" />
+          <div class="gallery-item-overlay">
+            <span class="gallery-item-icon" aria-hidden="true">🔍</span>
+            <p>Sports</p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="gallery-note">
+        <p>📝 <em>These images are representative placeholders. Actual school photographs will be added when provided by an authorised school representative.</em></p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================
+       LIGHTBOX
+  ========================================================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image lightbox" hidden>
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-container">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">✕</button>
+      <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous image">‹</button>
+      <div class="lightbox-image-wrap">
+        <img src="" alt="" id="lightboxImg" />
+        <p class="lightbox-caption" id="lightboxCaption"></p>
+      </div>
+      <button class="lightbox-next" id="lightboxNext" aria-label="Next image">›</button>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       CONTACT SECTION
+  ========================================================== -->
+  <section class="section contact-section" id="contact" aria-labelledby="contact-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Get In Touch</span>
+        <h2 class="section-title" id="contact-heading">Contact Us</h2>
+        <div class="title-ornament" aria-hidden="true"></div>
+        <p class="section-desc">We welcome enquiries from prospective students, parents, alumni and the wider community. Please use the contact details below to reach us.</p>
+      </div>
+
+      <div class="contact-layout">
+
+        <!-- Contact Info -->
+        <div class="contact-info">
+          <h3>School Contact Information</h3>
+          <div class="contact-disclaimer">
+            <p>⚠️ The contact details below are placeholder values. Replace them with the verified, official contact information of Baricho Boys National High School before publishing.</p>
+          </div>
+
+          <ul class="contact-list">
+            <li class="contact-item">
+              <span class="contact-icon" aria-hidden="true">📍</span>
+              <div>
+                <strong>Address</strong>
+                <p>Baricho Boys National High School<br/>
+                [Street / Road Name]<br/>
+                Kirinyaga County, Kenya<br/>
+                P.O. Box [XXX] — [Town Name]</p>
+              </div>
+            </li>
+            <li class="contact-item">
+              <span class="contact-icon" aria-hidden="true">📞</span>
+              <div>
+                <strong>Telephone</strong>
+                <p><a href="tel:+254XXXXXXXXX">+254 XXX XXX XXX</a> <em>(placeholder)</em></p>
+              </div>
+            </li>
+            <li class="contact-item">
+              <span class="contact-icon" aria-hidden="true">✉️</span>
+              <div>
+                <strong>Email</strong>
+                <p><a href="mailto:info@barichohighschool.sc.ke">info@barichohighschool.sc.ke</a></p>
+              </div>
+            </li>
+            <li class="contact-item">
+              <span class="contact-icon" aria-hidden="true">🕐</span>
+              <div>
+                <strong>Office Hours</strong>
+                <p>Monday – Friday: 8:00 AM – 5:00 PM<br/>Saturday: 9:00 AM – 1:00 PM (term time)<br/><em>(placeholder — confirm official hours)</em></p>
+              </div>
+            </li>
+          </ul>
+
+          <!-- Map placeholder -->
+          <div class="map-placeholder" aria-label="Google Maps location placeholder">
+            <div class="map-placeholder-inner">
+              <span aria-hidden="true">🗺️</span>
+              <p>Google Maps embed goes here.</p>
+              <small>Replace with the official embedded Google Maps location of Baricho Boys National High School, Kirinyaga County, Kenya.</small>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-wrap">
+          <h3>Send a Message</h3>
+          <p class="form-note">Use this form to send an enquiry. Fields marked with <span aria-hidden="true">*</span><span class="sr-only">an asterisk</span> are required.</p>
+
+          <form class="contact-form" id="contactForm" novalidate aria-label="Contact enquiry form">
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">First Name <span aria-hidden="true">*</span></label>
+                <input type="text" id="firstName" name="firstName" placeholder="Your first name" required autocomplete="given-name" />
+                <span class="form-error" id="firstNameError" role="alert" aria-live="polite"></span>
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name <span aria-hidden="true">*</span></label>
+                <input type="text" id="lastName" name="lastName" placeholder="Your last name" required autocomplete="family-name" />
+                <span class="form-error" id="lastNameError" role="alert" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address <span aria-hidden="true">*</span></label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required autocomplete="email" />
+              <span class="form-error" id="emailError" role="alert" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+254 XXX XXX XXX" autocomplete="tel" />
+            </div>
+
+            <div class="form-group">
+              <label for="enquiryType">Nature of Enquiry <span aria-hidden="true">*</span></label>
+              <select id="enquiryType" name="enquiryType" required>
+                <option value="" disabled selected>Select enquiry type</option>
+                <option value="admissions">Admissions</option>
+                <option value="academics">Academics</option>
+                <option value="fees">Fees &amp; Finance</option>
+                <option value="sports">Sports &amp; Activities</option>
+                <option value="alumni">Alumni</option>
+                <option value="media">Media &amp; Press</option>
+                <option value="general">General Enquiry</option>
+              </select>
+              <span class="form-error" id="enquiryTypeError" role="alert" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message <span aria-hidden="true">*</span></label>
+              <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+              <span class="form-error" id="messageError" role="alert" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="btn btn-gold btn-full">Send Message</button>
+
+            <div class="form-success" id="formSuccess" role="status" aria-live="polite" hidden>
+              ✅ Thank you for your message. We will respond as soon as possible.
+            </div>
+
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       FOOTER
+  ========================================================== -->
+  <footer class="footer" id="footer" aria-label="Site footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+
+          <!-- Brand column -->
+          <div class="footer-col footer-brand-col">
+            <div class="footer-crest" aria-hidden="true">
+              <img src="images/school-crest.png" alt="Baricho Boys National High School crest" class="footer-crest-img" />
+          </div>
+            <h2 class="footer-school-name">BARICHO BOYS<br/>NATIONAL HIGH SCHOOL</h2>
+            <p class="footer-tagline">Excellence in Education, Character and Leadership.</p>
+            <p class="footer-location">📍 Kirinyaga County, Kenya</p>
+            <!-- Social placeholders -->
+            <div class="footer-social" aria-label="Social media links (placeholders)">
+              <a href="#" class="social-link" aria-label="Facebook (placeholder)" title="Facebook">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+              </a>
+              <a href="#" class="social-link" aria-label="Twitter / X (placeholder)" title="Twitter">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+              </a>
+              <a href="#" class="social-link" aria-label="Instagram (placeholder)" title="Instagram">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              </a>
+              <a href="#" class="social-link" aria-label="YouTube (placeholder)" title="YouTube">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 001.46 6.42 29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58zM9.75 15.02V8.98L15.5 12l-5.75 3.02z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="footer-col">
+            <h3 class="footer-col-title">Quick Links</h3>
+            <ul class="footer-links">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About the School</a></li>
+              <li><a href="#academics">Academics</a></li>
+              <li><a href="#departments">Departments</a></li>
+              <li><a href="#administration">Administration</a></li>
+              <li><a href="#student-life">Student Life</a></li>
+              <li><a href="#sports">Sports</a></li>
+            </ul>
+          </div>
+
+          <!-- More Links -->
+          <div class="footer-col">
+            <h3 class="footer-col-title">More</h3>
+            <ul class="footer-links">
+              <li><a href="#news">News &amp; Events</a></li>
+              <li><a href="#gallery">Photo Gallery</a></li>
+              <li><a href="#contact">Contact Us</a></li>
+              <li><a href="#">Alumni Network</a></li>
+              <li><a href="#">School Calendar</a></li>
+              <li><a href="#">Admissions</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact column -->
+          <div class="footer-col">
+            <h3 class="footer-col-title">Contact</h3>
+            <ul class="footer-contact-list">
+              <li>
+                <span aria-hidden="true">📍</span>
+                <span>Kirinyaga County, Kenya<br/><em>(Full address — placeholder)</em></span>
+              </li>
+              <li>
+                <span aria-hidden="true">📞</span>
+                <a href="tel:+254XXXXXXXXX">+254 XXX XXX XXX <em>(placeholder)</em></a>
+              </li>
+              <li>
+                <span aria-hidden="true">✉️</span>
+                <a href="mailto:info@barichohighschool.sc.ke">info@barichohighschool.sc.ke</a>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer bottom -->
+    <div class="footer-bottom">
+      <div class="container">
+        <p class="footer-copy">
+          &copy; <span id="copyrightYear"></span> Baricho Boys National High School.
+          Website concept designed and developed by a student for educational showcase purposes.
+        </p>
+        <p class="footer-disclaimer-note">
+          ⚠️ This is a <strong>student-created showcase concept</strong>. It is not the official website of Baricho Boys National High School and is not authorised by the school administration.
+        </p>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top of page" title="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"/>
+    </svg>
+  </button>
+
+  <!-- Main JS -->
+  <script src="js/main.js"></script>
+</body>
+</html>

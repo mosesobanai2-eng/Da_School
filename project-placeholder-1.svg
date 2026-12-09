@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="250" viewBox="0 0 400 250">
+  <rect width="400" height="250" fill="#f3f4f6"/>
+  <!-- Browser window mockup -->
+  <rect x="50" y="40" width="300" height="170" rx="8" fill="#ffffff" stroke="#e5e7eb" stroke-width="2"/>
+  <!-- Browser bar -->
+  <rect x="50" y="40" width="300" height="30" rx="8" fill="#2563eb"/>
+  <circle cx="65" cy="55" r="4" fill="#ffffff"/>
+  <circle cx="80" cy="55" r="4" fill="#ffffff"/>
+  <circle cx="95" cy="55" r="4" fill="#ffffff"/>
+  <!-- Content lines -->
+  <rect x="70" y="90" width="120" height="12" rx="4" fill="#e5e7eb"/>
+  <rect x="70" y="115" width="180" height="8" rx="4" fill="#f3f4f6"/>
+  <rect x="70" y="135" width="160" height="8" rx="4" fill="#f3f4f6"/>
+  <rect x="70" y="155" width="140" height="8" rx="4" fill="#f3f4f6"/>
+  <!-- Button -->
+  <rect x="70" y="180" width="80" height="20" rx="10" fill="#2563eb"/>
+  <text x="200" y="230" text-anchor="middle" font-family="Poppins, sans-serif" font-size="14" fill="#6b7280" font-weight="500">Personal Website</text>
+</svg>

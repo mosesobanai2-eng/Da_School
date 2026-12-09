@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="250" viewBox="0 0 400 250">
+  <rect width="400" height="250" fill="#f9fafb"/>
+  <!-- Ground line -->
+  <line x1="30" y1="195" x2="370" y2="195" stroke="#9ca3af" stroke-width="2"/>
+  <!-- Dino -->
+  <g transform="translate(80, 110)">
+    <!-- Body -->
+    <rect x="10" y="30" width="40" height="45" rx="4" fill="#374151"/>
+    <!-- Head -->
+    <rect x="30" y="10" width="30" height="28" rx="4" fill="#374151"/>
+    <!-- Eye -->
+    <circle cx="52" cy="20" r="3" fill="#f9fafb"/>
+    <!-- Mouth -->
+    <rect x="55" y="27" width="10" height="4" rx="2" fill="#374151"/>
+    <!-- Leg 1 -->
+    <rect x="20" y="72" width="12" height="20" rx="2" fill="#374151"/>
+    <!-- Leg 2 -->
+    <rect x="35" y="72" width="12" height="20" rx="2" fill="#374151"/>
+    <!-- Tail -->
+    <polygon points="10,55 -15,65 10,65" fill="#374151"/>
+  </g>
+  <!-- Cactus 1 -->
+  <g transform="translate(260, 150)">
+    <rect x="10" y="0" width="12" height="45" rx="2" fill="#16a34a"/>
+    <rect x="0" y="10" width="12" height="8" rx="2" fill="#16a34a"/>
+    <rect x="20" y="15" width="12" height="8" rx="2" fill="#16a34a"/>
+  </g>
+  <!-- Cactus 2 -->
+  <g transform="translate(320, 162)">
+    <rect x="8" y="0" width="10" height="33" rx="2" fill="#16a34a"/>
+    <rect x="0" y="8" width="10" height="6" rx="2" fill="#16a34a"/>
+    <rect x="16" y="12" width="10" height="6" rx="2" fill="#16a34a"/>
+  </g>
+  <!-- Cloud (the browser header hint) -->
+  <rect x="20" y="20" width="360" height="22" rx="4" fill="#f3f4f6"/>
+  <text x="40" y="35" font-family="monospace" font-size="11" fill="#374151">No internet  |  Try reconnecting</text>
+  <circle cx="345" cy="31" r="6" fill="#e5e7eb"/>
+  <text x="345" y="35" text-anchor="middle" font-family="monospace" font-size="9" fill="#6b7280">↺</text>
+</svg>
